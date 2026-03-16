@@ -1,0 +1,143 @@
+Exercícios – Elementos de linha e de
+bloco - HTML
+
+Exercício 1 – Elemento de bloco
+
+Peça para eles colarem o código:
+<h1>Título</h1>
+<p>Primeiro parágrafo</p>
+<p>Segundo parágrafo</p>
+Perguntas para eles responderem:
+
+• Cada elemento ficou em uma linha diferente?
+
+ficam em uma linha diferente
+
+• Existe espaço entre eles?
+
+existe espaco entre elas
+
+
+Exercício 2 – Elemento de linha
+
+Agora peça para testar:
+<p>Meu nome é <b>Raquel</b> e estou aprendendo <i>HTML</i>.</p>
+Perguntas:
+
+• As palavras ficaram na mesma linha?
+
+elas ficaram na mmesma linha
+
+• O texto que está dentro de <b> ou <i> quebrou a linha?
+
+nao quebrou nenhuma linha
+
+Exercício 3 – Teste do div
+
+Peça para testar:
+<div>Primeiro bloco</div>
+<div>Segundo bloco</div>
+Perguntas:
+
+• Os textos ficaram um abaixo do outro?
+
+sim, ficaram abaixo um do outro 
+
+• Eles ocuparam a linha inteira?
+
+SIM
+
+Exercício 4 – Teste do span
+Agora:
+<p>Este texto tem uma palavra em <span>destaque</span>.</p>
+Pergunte:
+
+• O texto mudou de linha?
+
+nao
+
+• O span ficou no meio da frase?
+
+nao
+
+
+Exercício 5 – Comparação direta
+
+Peça para eles rodarem este código:
+<div>Bloco 1</div>
+<div>Bloco 2</div>
+<span>Linha 1</span>
+<span>Linha 2</span>
+Perguntas:
+
+• Qual ficou um abaixo do outro?
+
+bloco 1 e bloco dois
+
+• Qual ficou na mesma linha?
+
+linha 1 e linha 2
+
+Exercício 6 – Misturando elementos
+
+Peça para eles executarem:
+<p>Aprendendo <b>HTML</b> com <span>elementos de linha</span> e
+<div>bloco</div>.</p>
+
+Perguntas:
+
+• O que aconteceu com o <div> dentro do parágrafo?
+
+ele foi separado em outra linha
+
+• O texto que estava depois mudou de lugar?
+
+sim
+
+Exercício 7 – Teste com borda
+
+<div style="border: 1px solid black;">Elemento DIV</div>
+<span style="border: 1px solid red;">Elemento SPAN</span>
+<span style="border: 1px solid red;">Outro SPAN</span>
+Perguntas:
+
+• Qual ocupa a linha inteira?
+
+elemento div
+
+• Qual fica lado a lado?
+
+elemento span
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>um cara legal</h1>
+<p>um</p>
+<p>cara</p>
+<p>Meu nome é <b>Raquel</b> e estou aprendendo <i>HTML</i>.</p>
+   <div>Primeiro bloco</div>
+   <div>Segundo bloco</div>
+   <span>destaque</span>.</p>
+   <div>Bloco 1</div>
+   <div>Bloco 2</div>
+   <span>Linha 1</span>
+   <span>Linha 2</span>
+
+   <p>Aprendendo <b>HTML</b> com <span>elementos de linha</span> e
+    <div>bloco</div>.</p>
+    <div style="border: 1px solid black;">Elemento DIV</div>
+    <span style="border: 1px solid red;">Elemento SPAN</span>
+    <span style="border: 1px solid red;">Outro SPAN</span>
+        
+
+</body>
+</html>
+
